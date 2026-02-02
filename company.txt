@@ -1,2 +1,2 @@
-Company Name: ABC Ltd
+Company Name: ABC Limited
 Location: Pune
